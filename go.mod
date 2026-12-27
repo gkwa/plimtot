@@ -2,7 +2,7 @@ module github.com/TaylorMonacelli/plimtot
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/apex/log v1.9.0
